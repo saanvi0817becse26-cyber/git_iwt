@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Portal</title>
+</head>
+<body>
+  <h1>Online Student Registration Portal</h1>
+  <form action="/register" method="post">
+    <fieldset>
+      <legend>Student Information</legend>
+      <p>
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter full name">
+      </p>
+      <p>
+        <label for="rollno">Roll Number:</label><br>
+        <input type="text" id="rollno" name="rollno" placeholder="e.g., 2610990817">
+      </p>
+      <p>
+        <label for="password">Portal Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="Create password">
+      </p>
+      <p>
+        <span>Gender:</span><br>
+        <input type="radio" id="g-female" name="gender" value="Female">
+        <label for="g-female">Female</label>
+        <input type="radio" id="g-male" name="gender" value="Male">
+        <label for="g-male">Male</label>
+        <input type="radio" id="g-other" name="gender" value="Other">
+        <label for="g-other">Other</label>
+      </p>
+      <p>
+        <label for="branch">Program / Branch:</label><br>
+        <select id="branch" name="branch">
+          <option value="">-- Select Program --</option>
+          <option value="CSE">B.E. Computer Science & Engineering</option>
+          <option value="ECE">B.E. Electronics & Communication</option>
+          <option value="ME">B.E. Mechanical Engineering</option>
+        </select>
+      </p>
+      <p>
+        <span>Technical Societies:</span><br>
+        <input type="checkbox" id="soc-web" name="society" value="WebDev">
+        <label for="soc-web">Web Development Club</label><br>
+        <input type="checkbox" id="soc-ai" name="society" value="AI">
+        <label for="soc-ai">AI & Data Science Society</label><br>
+        <input type="checkbox" id="soc-acm" name="society" value="ACM">
+        <label for="soc-acm">ACM Student Chapter</label>
+      </p>
+      <p>
+        <label for="address">Residential Address:</label><br>
+        <textarea id="address" name="address" rows="3" cols="40" placeholder="Enter address"></textarea>
+      </p>
+      <button type="submit">Submit Registration</button>
+      <button type="reset">Reset Form</button>
+    </fieldset>
+  </form>
+</body>
+</html>
