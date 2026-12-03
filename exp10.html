@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      color: #111827;
+      background: #ffffff;
+      line-height: 1.6;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+    }
+    .skip-link:focus {
+      position: static;
+      background: #111827;
+      color: #ffffff;
+      padding: 8px 12px;
+      display: inline-block;
+    }
+    :focus-visible {
+      outline: 3px solid #0f766e;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header>
+    <h1>Accessible Student Portal</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="#notices">Notices</a></li>
+        <li><a href="#query-form">Accessible Form</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <section id="notices" aria-labelledby="notices-heading">
+      <h2 id="notices-heading">Campus Library Notices</h2>
+      <img src="campus-library.jpg" alt="University central library reading hall with study desks and natural lighting" width="420" height="220">
+      <p>Extended study hall hours are active during practical examination weeks.</p>
+    </section>
+    <section id="query-form" aria-labelledby="form-heading">
+      <h2 id="form-heading">Student Assistance Form</h2>
+      <form action="/accessible-submit" method="post">
+        <fieldset>
+          <legend>Contact Details</legend>
+          <p>
+            <label for="full-name">Full Name (required)</label><br>
+            <input type="text" id="full-name" name="full-name" required aria-required="true" autocomplete="name">
+          </p>
+          <p>
+            <label for="student-email">University Email (required)</label><br>
+            <input type="email" id="student-email" name="student-email" required aria-required="true" autocomplete="email" aria-describedby="email-help"><br>
+            <span id="email-help">Enter your official @chitkara.edu.in email address.</span>
+          </p>
+          <button type="submit">Submit Form</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Accessibility Support: support@chitkara.edu.in</p>
+  </footer>
+</body>
+</html>
