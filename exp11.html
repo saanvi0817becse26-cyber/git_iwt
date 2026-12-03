@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inline, Internal & External CSS Demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    h1 {
+      color: rgb(29, 78, 216);
+      font-size: 2rem;
+      text-transform: capitalize;
+      margin-top: 0;
+    }
+    .highlight {
+      color: #14532d;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>styling with inline, internal, and external css</h1>
+    <p class="lead">
+      This paragraph demonstrates <span class="highlight">external and internal CSS</span>
+      using relative units (<code>rem</code>), hex/RGB colors, and typography properties.
+    </p>
+    <p style="color: #047857; font-style: italic; font-size: 0.95rem;">
+      This line is styled directly with inline CSS.
+    </p>
+  </div>
+</body>
+</html>
