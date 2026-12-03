@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Transforms, Transitions & Keyframe Animations</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 32px; background: #f1f5f9; color: #0f172a; }
+    @keyframes pulseBadge {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+    .live-pill {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      background: #dc2626; color: #fff; font-size: 0.85rem; font-weight: bold;
+      animation: pulseBadge 1.8s infinite ease-in-out;
+    }
+    .showcase-card {
+      width: 300px; margin-top: 20px; padding: 16px; background: #ffffff; border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .showcase-card:hover { transform: translateY(-6px); border-color: #2563eb; }
+    .thumb-box { overflow: hidden; border-radius: 6px; }
+    .thumb-box img { display: block; width: 100%; height: 150px; object-fit: cover; transition: transform 0.4s ease; }
+    .showcase-card:hover .thumb-box img { transform: scale(1.07); }
+    .action-btn {
+      margin-top: 12px; padding: 9px 15px; border: none; border-radius: 6px;
+      background: #2563eb; color: #fff; font-weight: bold; cursor: pointer;
+      transition: background-color 0.25s ease, transform 0.2s ease;
+    }
+    .action-btn:hover { background: #1d4ed8; transform: translateX(3px); }
+  </style>
+</head>
+<body>
+  <span class="live-pill">LIVE</span>
+  <h1>Interactive Motion & Transitions</h1>
+  <div class="showcase-card">
+    <div class="thumb-box"><img src="tech-lab.jpg" alt="Students working in computer lab"></div>
+    <h2>Cloud & Web Lab</h2>
+    <p>Smooth hover transitions, scale transforms, and keyframe badge animation.</p>
+    <button class="action-btn" type="button">Explore Lab</button>
+  </div>
+</body>
+</html>
