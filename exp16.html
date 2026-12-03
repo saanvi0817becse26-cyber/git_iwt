@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo-Classes & Pseudo-Elements Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 32px; background: #f9fafb; color: #111827; }
+    h1::before { content: "[ "; color: #2563eb; }
+    h1::after { content: " ]"; color: #2563eb; }
+    ul.task-list { list-style: none; padding-left: 0; max-width: 420px; }
+    ul.task-list li {
+      padding: 10px 14px;
+      margin-bottom: 8px;
+      background: #ffffff;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+    }
+    ul.task-list li::before { content: "\2714 "; color: #16a34a; font-weight: bold; }
+    ul.task-list li:first-child { border-color: #2563eb; }
+    ul.task-list li:last-child::after { content: " (Latest)"; color: #dc2626; font-size: 0.85em; }
+    ul.task-list li:hover { background-color: #eff6ff; }
+    a.cta-link:hover, a.cta-link:focus { color: #1d4ed8; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h1>Web Lab Milestones</h1>
+  <ul class="task-list">
+    <li>Set up HTML5 document structure</li>
+    <li>Style pages with CSS3 selectors</li>
+    <li>Build responsive layouts</li>
+  </ul>
+  <p><a class="cta-link" href="#top">Back to top</a></p>
+</body>
+</html>
