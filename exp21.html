@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Optimized College Event Webpage</title>
+  <!-- Consolidated & minified critical CSS -->
+  <style>
+    body{margin:0;font-family:Arial,sans-serif;background:#fff;color:#111}
+    .wrap{max-width:1000px;margin:0 auto;padding:16px}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    img{max-width:100%;height:auto;display:block}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Annual Tech Fest — Optimized Media</h1>
+    <p>Uses WebP images with JPEG fallback, explicit width/height to prevent layout shift, and lazy loading.</p>
+    <div class="gallery">
+      <picture>
+        <source srcset="stage-main.webp" type="image/webp">
+        <img src="stage-main.jpg" alt="Main stage lighting during opening ceremony" width="600" height="360" loading="eager">
+      </picture>
+      <picture>
+        <source srcset="robotics-expo.webp" type="image/webp">
+        <img src="robotics-expo.jpg" alt="Students demonstrating autonomous rover" width="600" height="360" loading="lazy">
+      </picture>
+    </div>
+    <video controls preload="metadata" width="480" height="270" style="margin-top:16px;max-width:100%;">
+      <source src="highlights-compressed.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+  </div>
+</body>
+</html>
+
