@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal - UI/UX Structured Interface</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.5;
+      color: #1f2937;
+      background: #f8fafc;
+    }
+    header {
+      background: #1e3a8a;
+      color: #ffffff;
+      padding: 16px 24px;
+    }
+    nav a {
+      color: #e0e7ff;
+      margin-right: 18px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 16px;
+    }
+    section {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    button {
+      background: #1d4ed8;
+      color: #fff;
+      border: none;
+      padding: 9px 15px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1e40af;
+    }
+    #feedback {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 4px;
+      background: #dcfce7;
+      color: #166534;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chitkara Student Portal</h1>
+    <nav aria-label="Portal Navigation">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#courses">My Courses</a>
+      <a href="#helpdesk">Support Request</a>
+    </nav>
+  </header>
+  <main>
+    <section id="dashboard">
+      <h2>Welcome, Saanvi (2610990817)</h2>
+      <p>Access your registered semester subjects and submit academic support requests in one place.</p>
+    </section>
+    <section id="courses">
+      <h2>Enrolled Subjects</h2>
+      <ul>
+        <li>26CSE0106 - Introduction to Web Technologies</li>
+        <li>26CSE0101 - Programming Fundamentals</li>
+      </ul>
+    </section>
+    <section id="helpdesk">
+      <h2>Student Support Form</h2>
+      <form onsubmit="handleFeedback(event)">
+        <p>
+          <label for="topic">Query Subject:</label><br>
+          <input type="text" id="topic" name="topic" required placeholder="e.g., Practical file verification">
+        </p>
+        <p>
+          <label for="message">Description:</label><br>
+          <textarea id="message" name="message" rows="3" cols="45" required></textarea>
+        </p>
+        <button type="submit">Submit Query</button>
+      </form>
+      <div id="feedback" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <script>
+    function handleFeedback(e) {
+      e.preventDefault();
+      var t = document.getElementById("topic").value;
+      var fb = document.getElementById("feedback");
+      fb.style.display = "block";
+      fb.textContent = "Success: Your query regarding \"" + t + "\" has been submitted.";
+    }
+  </script>
+</body>
+</html>
