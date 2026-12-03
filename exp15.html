@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Chronicle - Responsive News Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; font-size: 1rem; background: #f8fafc; color: #0f172a; }
+    .hero { min-height: 25vh; width: 100%; padding: 4vw 5%; background: #0f172a; color: #ffffff; }
+    .hero h1 { margin: 0 0 0.5rem 0; font-size: clamp(1.4rem, 3vw, 2.3rem); }
+    .news-grid {
+      display: grid;
+      grid-template-columns: 1fr; /* Mobile (< 600px) */
+      gap: 1.25rem;
+      padding: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .story { background: #ffffff; padding: 1.25rem; border-left: 0.25rem solid #dc2626; border-radius: 4px; }
+    @media (min-width: 600px) {
+      .news-grid { grid-template-columns: repeat(2, 1fr); } /* Tablet */
+    }
+    @media (min-width: 992px) {
+      .news-grid { grid-template-columns: repeat(3, 1fr); } /* Desktop */
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>Campus Chronicle — Daily Tech & Academic News</h1>
+    <p>Adapting seamlessly across mobile phones, tablets, and desktop screens.</p>
+  </header>
+  <main class="news-grid">
+    <article class="story"><h2>AI & Web Workshop</h2><p>Hands-on session on modern web standards scheduled next week.</p></article>
+    <article class="story"><h2>Digital Library Expanded</h2><p>24/7 remote access to peer-reviewed journals and e-books.</p></article>
+    <article class="story"><h2>Coding Cup 2026</h2><p>Student teams can register until Friday for algorithmic and web tracks.</p></article>
+  </main>
+</body>
+</html>
+
