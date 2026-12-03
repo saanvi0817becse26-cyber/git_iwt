@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validated Student Registration Form</title>
+</head>
+<body>
+  <h1>Student Registration Form (HTML5 Validation)</h1>
+  <form action="/submit-student" method="post">
+    <p>
+      <label for="st-name">Full Name*:</label><br>
+      <input type="text" id="st-name" name="st-name" required minlength="3" maxlength="60"
+             pattern="[A-Za-z ]+" title="Only letters and spaces allowed (3 to 60 characters).">
+    </p>
+    <p>
+      <label for="st-email">College Email*:</label><br>
+      <input type="email" id="st-email" name="st-email" required placeholder="student@chitkara.edu.in">
+    </p>
+    <p>
+      <label for="st-phone">Mobile Number (10 digits)*:</label><br>
+      <input type="tel" id="st-phone" name="st-phone" required pattern="[6-9][0-9]{9}" maxlength="10"
+             title="Enter a valid 10-digit mobile number starting with 6-9.">
+    </p>
+    <p>
+      <label for="st-age">Age (17-30)*:</label><br>
+      <input type="number" id="st-age" name="st-age" required min="17" max="30" step="1">
+    </p>
+    <p>
+      <label for="st-pass">Password (min 8 chars)*:</label><br>
+      <input type="password" id="st-pass" name="st-pass" required minlength="8" maxlength="32"
+             pattern="(?=.*\d)(?=.*[A-Za-z]).{8,}"
+             title="At least 8 characters including letters and at least one number.">
+    </p>
+    <p>
+      <label for="st-dob">Date of Birth*:</label><br>
+      <input type="date" id="st-dob" name="st-dob" required min="1995-01-01" max="2010-12-31">
+    </p>
+    <p>
+      <input type="checkbox" id="st-agree" name="st-agree" required>
+      <label for="st-agree">I confirm that the above details are accurate.*</label>
+    </p>
+    <button type="submit">Register</button>
+    <button type="reset">Clear</button>
+  </form>
+</body>
+</html>
