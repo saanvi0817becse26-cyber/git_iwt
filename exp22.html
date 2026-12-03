@@ -1,0 +1,18 @@
+# Step 1: Initialize local project folder and Git repository
+mkdir iwt-portfolio-saanvi && cd iwt-portfolio-saanvi
+git init
+
+# Step 2: Ensure entry point index.html and assets are in the root folder
+# Files: index.html, styles.css, assets/
+
+# Step 3: Stage, commit, and push files to GitHub repository
+git add .
+git commit -m "Deploy static website to GitHub Pages"
+git branch -M main
+git remote add origin https://github.com/saanvi-2610990817/iwt-website.git
+git push -u origin main
+
+# Step 4: Configure GitHub Pages in Browser
+# Open GitHub Repository -> Settings -> Pages
+# Source: "Deploy from a branch" | Branch: "main" | Folder: "/ (root)" -> Save
+# Live URL generated: https://saanvi-2610990817.github.io/iwt-website/
