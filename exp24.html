@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mini Project: CampusTech Hub built with HTML5, CSS3, and Bootstrap 5.">
+  <title>CampusTech Hub — IWT Mini Project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero-banner { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fff; padding: 3rem 1rem; }
+    .feature-card { transition: transform 0.25s ease; }
+    .feature-card:hover { transform: translateY(-4px); }
+  </style>
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">CampusTech Hub</a>
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link" href="#tracks">Tracks</a>
+        <a class="nav-link" href="#register">Register</a>
+      </div>
+    </div>
+  </nav>
+  <header class="hero-banner text-center">
+    <div class="container">
+      <h1 class="display-6 fw-bold">Build Modern, Accessible Web Apps</h1>
+      <p class="lead mb-3">Integrating Semantic HTML5, CSS3, Bootstrap 5, QA Validation & GitHub Pages.</p>
+      <a href="#register" class="btn btn-warning fw-semibold">Register Now</a>
+    </div>
+  </header>
+  <main class="container my-4 flex-grow-1">
+    <section id="tracks" class="row g-3 mb-4">
+      <div class="col-md-4"><div class="card feature-card h-100 p-3"><h2 class="h5 text-primary">1. Semantic HTML5</h2><p class="mb-0">Accessible landmarks, media, and validated inputs.</p></div></div>
+      <div class="col-md-4"><div class="card feature-card h-100 p-3"><h2 class="h5 text-primary">2. CSS3 & Bootstrap</h2><p class="mb-0">Responsive grid, Flexbox, and smooth transitions.</p></div></div>
+      <div class="col-md-4"><div class="card feature-card h-100 p-3"><h2 class="h5 text-primary">3. QA & Hosting</h2><p class="mb-0">DevTools auditing and live GitHub Pages deployment.</p></div></div>
+    </section>
+    <section id="register" class="card p-3 mx-auto" style="max-width: 600px;">
+      <h2 class="h5 mb-3">Workshop Registration</h2>
+      <form onsubmit="event.preventDefault(); document.getElementById('msg').textContent='Registered successfully!';">
+        <div class="mb-2"><label for="pName" class="form-label">Name</label><input type="text" id="pName" class="form-control" required></div>
+        <div class="mb-2"><label for="pEmail" class="form-label">Email</label><input type="email" id="pEmail" class="form-control" required></div>
+        <button type="submit" class="btn btn-primary btn-sm">Submit</button>
+        <span id="msg" class="ms-2 text-success fw-semibold"></span>
+      </form>
+    </section>
+  </main>
+  <footer class="bg-dark text-white text-center py-2"><small>Mini Project by Saanvi (2610990817) — 26CSE0106</small></footer>
+</body>
+</html>
