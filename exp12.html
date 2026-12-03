@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile - CSS Selectors, Specificity & Inheritance</title>
+  <style>
+    /* Inheritance: child elements inherit font-family and color */
+    body { font-family: Georgia, serif; color: #334155; background-color: #f8fafc; padding: 24px; }
+    /* Element selector (0,0,1) */
+    p { font-size: 16px; }
+    /* Class selector (0,1,0) */
+    .badge { display: inline-block; padding: 4px 10px; background: #dbeafe; color: #1e40af; border-radius: 4px; }
+    /* Combined / Descendant selector (0,1,1) */
+    #profile-card .role { color: #0f766e; font-weight: bold; }
+    /* Attribute selector (0,1,0) */
+    a[target="_blank"] { color: #7c3aed; text-decoration: none; border-bottom: 1px dashed #7c3aed; }
+    /* ID selector (1,0,0) */
+    #profile-card {
+      max-width: 520px;
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 20px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <article id="profile-card">
+    <h2>Saanvi (2610990817)</h2>
+    <p class="role">B.E. CSE — Semester 1</p>
+    <p>
+      Demonstrating selector specificity (<code>#id</code> &gt; <code>.class / [attr]</code> &gt; <code>element</code>)
+      and <span class="badge">CSS Inheritance</span>.
+    </p>
+    <p>Portfolio: <a href="https://example.com/saanvi" target="_blank" rel="noopener noreferrer">View Projects</a></p>
+  </article>
+</body>
+</html>
