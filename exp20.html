@@ -1,0 +1,37 @@
+<!-- Corrected & Validated College Webpage
+Fixes applied via DevTools & W3C Validator:
+1. Closed unclosed <h1> and <p> tags.
+2. Fixed broken anchor link href="#abotu" -> href="#about".
+3. Fixed CSS typo "text-align: centerr" -> "text-align: center" and added missing semicolons. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debugged & Validated College Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f8fafc; color: #0f172a; }
+    .banner { text-align: center; padding: 20px; background-color: #e0e7ff; border-radius: 6px; }
+    nav a { margin-right: 12px; color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <header class="banner">
+    <h1>College Information Center</h1>
+    <nav aria-label="Main Links">
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <h2>About Us</h2>
+      <p>All HTML and CSS syntax errors have been resolved and verified with W3C validators.</p>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: info@chitkara.edu.in</p>
+    </section>
+  </main>
+</body>
+</html>
