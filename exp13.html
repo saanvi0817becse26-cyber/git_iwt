@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product / Service Card - Box Model & box-sizing</title>
+  <style>
+    .container { padding: 24px; background-color: #f3f4f6; font-family: Arial, sans-serif; }
+    .service-card {
+      box-sizing: border-box;
+      width: 320px;
+      min-height: 230px;
+      margin: 16px auto;
+      padding: 20px;
+      border: 2px solid #2563eb;
+      border-radius: 10px;
+      background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+    }
+    .service-card h2 { margin-top: 0; margin-bottom: 10px; color: #1e3a8a; }
+    .price-tag {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 6px 12px;
+      border: 1px solid #1d4ed8;
+      border-radius: 4px;
+      background-color: #dbeafe;
+      color: #1e40af;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="service-card">
+      <h2>Web Hosting Starter Pack</h2>
+      <p>Includes 10 GB SSD storage, free SSL certificate, daily backups, and 24/7 developer support.</p>
+      <span class="price-tag">&#8377;299 / month</span>
+    </div>
+  </div>
+</body>
